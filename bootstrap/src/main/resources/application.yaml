@@ -204,7 +204,7 @@ ai:
   providers:
     siliconflow:
       url: https://api.siliconflow.cn
-      api-key: sk-umpegnqgcodbdvstnrsfofyoorxrholigzatphfcujtkucht
+      api-key: ${SILICONFLOW_API_KEY:}
       endpoints:
         chat: /v1/chat/completions
         embedding: /v1/embeddings
@@ -215,7 +215,7 @@ ai:
         embedding: /v1/embeddings
     bailian:
       url: https://dashscope.aliyuncs.com
-      api-key: sk-ws-H.PEYPEIM.9feU.MEYCIQD1nHYh8q-Ou3dMCa9c2C4_cvqbZqkjhGCLe-Yvn4UU7QIhAN8dK4NeneHLtkDNABsQw0joDDq5RVZ5gYkEQAJpZvDx #${BAILIAN_API_KEY:}
+      api-key:  ${BAILIAN_API_KEY:}
       endpoints:
         chat: /compatible-mode/v1/chat/completions
         rerank: /api/v1/services/rerank/text-rerank/text-rerank
@@ -228,7 +228,7 @@ ai:
         embedding: /v1/embeddings
     deepseek:
       url: https://api.deepseek.com
-      api-key: sk-d207ee319f914a5d8c8554eb4b7022de #${DEEPSEEK_API_KEY:}
+      api-key:  #${DEEPSEEK_API_KEY:}
       endpoints:
         chat: /v1/chat/completions
 
@@ -317,7 +317,7 @@ ai:
 # MinerU SaaS API 配置（PDF / Word / PPT 走 MinerU 解析）
 mineru:
   api-url: https://mineru.net/api/v4
-  api-key: sk-gbLUDwRs1E5eYDDKeGYQYvbVCVfPWdxv8Ul6zhtJ9TxD0W37 #${MINERU_API_KEY:}
+  api-key:  #${MINERU_API_KEY:}
   poll-interval-seconds: 5
   timeout-seconds: 300
   enable-table: true
