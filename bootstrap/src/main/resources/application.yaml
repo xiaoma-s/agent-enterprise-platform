@@ -17,7 +17,7 @@ spring:
     type: com.zaxxer.hikari.HikariDataSource
     username: postgres
     password: 123456
-    url: jdbc:postgresql://192.168.100.129:5432/ragent1.0?client_encoding=UTF8
+    url: jdbc:postgresql://192.168.100.129:5432/ragent?client_encoding=UTF8
     hikari:
       connection-timeout: 5000
       idle-timeout: 600000
@@ -228,7 +228,7 @@ ai:
         embedding: /v1/embeddings
     deepseek:
       url: https://api.deepseek.com
-      api-key:  #${DEEPSEEK_API_KEY:}
+      api-key:  ${DEEPSEEK_API_KEY:}
       endpoints:
         chat: /v1/chat/completions
 
